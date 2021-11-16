@@ -1,2 +1,1 @@
-Hi,
-<h1>enz0 was here</h1>
+A PHP library for interacting with the Socrata API; for more libraries, check out the [Socrata Dev Portal](https://dev.socrata.com/libraries/).
